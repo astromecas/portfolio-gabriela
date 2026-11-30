@@ -40,18 +40,16 @@ const dados = {
             ],
             '3trim': [
                 {
-                    titulo: 'Narrativas Hiperlinks — Secos e Molhados',
-                    descricao: 'Produção de site/narrativa com hiperlinks sobre o grupo Secos e Molhados. [Inserir descrição da atividade.] Competência e Habilidade: C3 — Articular aspectos das identidades em textos e manifestações artísticas e culturais, considerando as práticas sociais e as linguagens utilizadas. H15 — Produzir trabalhos individuais e coletivos, explorando materiais e técnicas ligados ao universo das composições artísticas e de práticas corporais.',
-                    justificativa: '[Inserir análise crítica relacionada à atividade.]',
-                    link: '#',
-                    obs: 'Espaço reservado: inserir o link do site, a descrição e a análise crítica relacionada à atividade.'
+                    titulo: 'Redação — Formação da Leitura Crítica',
+                    descricao: 'Produção textual argumentativa sobre os desafios para a formação da leitura crítica diante do consumo acelerado de informações. Habilidades: C4, H22.',
+                    justificativa: 'O tema é atual e necessário por provocar reflexão sobre como o excesso de estímulos digitais prejudica a atenção e a construção de opinião própria.',
+                    imagem: 'redacao-nota-3trim.png'
                 },
                 {
-                    titulo: 'Redações — Plataforma Imagine',
-                    descricao: 'Redação produzida na plataforma Imagine. [Inserir tema e breve descrição da redação escolhida.] Competência e Habilidade: C4 — Produzir textos orais e escritos, utilizando-os como meio de acesso e permanência no mundo do trabalho, respondendo aos diferentes propósitos da comunicação. H22 — Produzir textos técnicos de acordo com uma estrutura estabelecida.',
-                    justificativa: '[Inserir análise crítica sobre a redação escolhida.]',
-                    imagem: '',
-                    obs: 'Espaço reservado: escolher uma das redações da plataforma Imagine, inserir o print no campo imagem e completar a análise crítica.'
+                    titulo: 'Narrativas Hiperlinks — Secos e Molhados',
+                    descricao: 'Criação colaborativa de um site de literatura digital com roteiros interativos baseados nas músicas e no contexto histórico da banda Secos & Molhados (1973). Habilidades: C3, H15.',
+                    justificativa: 'A atividade fugiu do tradicional ao unir análise histórica e musical com tecnologia, tornando o aprendizado mais dinâmico.',
+                    link: 'https://floresnoasfalto.netlify.app/'
                 }
             ]
         }
@@ -71,10 +69,9 @@ const dados = {
             '3trim': [
                 {
                     titulo: 'Ciclo Trigonométrico',
-                    descricao: 'Apresentação com todas as etapas do projeto sobre o Ciclo Trigonométrico. [Inserir descrição das etapas desenvolvidas.] Competência: C2 — Reconhecer e utilizar a linguagem algébrica e suas representações como a linguagem das ciências, necessária para expressar a relação entre grandezas e criar modelos descritivos permitindo conexões da matemática com fenômenos, sistemas naturais e tecnológicos. Habilidades: H5 — Ler e interpretar diferentes linguagens e representações envolvendo variações de grandezas; H16 — Compreender e construir modelos que correspondem a fenômenos periódicos.',
-                    justificativa: '[Inserir justificativa e análise sobre os conhecimentos trabalhados no projeto.]',
-                    link: '#',
-                    obs: 'Entrega: Apresentação com todas as etapas do projeto (inserir o link da apresentação).'
+                    descricao: 'Desenvolvimento e apresentação de uma maquete e de um jogo didático sobre as propriedades e aplicações dos ciclos trigonométricos. Competência e Habilidades: C2, H5, H16.',
+                    justificativa: 'Unir teoria e prática por meio de recursos lúdicos estimulou a criatividade em equipe e tornou a apresentação mais leve e acessível.',
+                    link: 'https://www.canva.com/design/DAHbK46vvGw/syUFrKExvUZ45glmD2Zq-A/view?utm_content=DAHbK46vvGw&utm_campaign=designshare&utm_medium=embeds&utm_source=link'
                 }
             ]
         }
@@ -119,27 +116,27 @@ const dados = {
             '3trim': [
                 {
                     titulo: 'Ciclos Biogeoquímicos — Biologia (Beux)',
-                    descricao: 'Entrega do painel na forma de infográfico ou apresentação com explicação da proposta e habilidades. [Inserir descrição da atividade realizada.] Competências e Habilidades: C1 — Compreender as ciências naturais e as tecnologias como construções humanas associadas à cultura dos povos e suas visões de mundo; H4 — Identificar, em textos, diagramas, gráficos, imagens e tabelas, informações relevantes para compreender um fenômeno ou conceito relacionado às Ciências da Natureza; C2 — Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica; H11 — Empregar procedimentos e práticas de observação, levantamento de hipótese, experimentação, coleta de dados e conclusões para resolução de problemas relacionados às Ciências da Natureza; C5 — Determinar as características das tecnologias associadas às Ciências da Natureza aplicadas em diferentes serviços ou contextos; H24 — Descrever as propriedades físicas, químicas e/ou biológicas dos materiais relacionando-os às finalidades às quais se destinam.',
-                    justificativa: '[Explicar quais os objetivos propostos pelo professor e quais conhecimentos trabalhou a partir do trabalho realizado.]',
+                    descricao: 'Análise dos desequilíbrios nos ciclos do nitrogênio e do fósforo causados pelo excesso de fertilizantes na agricultura, abordando causas, impactos, casos reais e soluções sustentáveis. Competências e Habilidades: C1, C2, C5, H4, H11, H24.',
+                    justificativa: 'O estudo de casos reais facilitou a compreensão prática de como a ação humana interfere no equilíbrio dos ecossistemas.',
                     links: [
+                        { label: 'Acessar Infográfico', url: 'https://www.canva.com/design/DAHcZD8fPUA/3WczQR_00KbJbfP0jDOPPA/view?utm_content=DAHcZD8fPUA&utm_campaign=designshare&utm_medium=embeds&utm_source=link' },
                         { label: 'Roteiro da Atividade', url: 'https://docs.google.com/document/d/1dStD-7c7277a5QzYCH-nrIQ1v4DnZkH8kYnp8Wt0Y-U/edit?usp=sharing' }
                     ],
-                    obs: 'Biologia (Beux) • Formato: Infográfico ou apresentação (adicionar o link da sua entrega em links).'
+                    obs: 'Biologia (Beux)'
                 },
                 {
                     titulo: 'Infográfico: Magnetismo no Mundo Real — Física (Ana)',
-                    descricao: 'Produção de infográfico sobre Magnetismo no Mundo Real. [Inserir descrição da proposta e do infográfico produzido.] Competências e Habilidades: C5 — Determinar as características das tecnologias associadas às Ciências da Natureza aplicadas em diferentes serviços ou contextos produtivos: indústria, manufatura, agricultura, agroindústria, extrativismo; H26 — Utilizar manuais para conhecer os processos de instalação e operação de diferentes equipamentos; H27 — Executar testes de controle para a comparação de serviços, materiais e produtos, utilizando parâmetros como custo e eficiência, empregabilidade, efeito colateral, riscos e benefícios; H28 — Reconhecer e utilizar nomenclatura e códigos científicos e tecnológicos para caracterizar materiais, substâncias e processos.',
-                    justificativa: '[Explicar quais os objetivos propostos pela professora e quais conhecimentos trabalhou a partir do trabalho realizado.]',
-                    link: '#',
-                    imagem: '',
-                    obs: 'Física (Ana) • Formato: Infográfico (inserir link ou imagem do infográfico).'
+                    descricao: 'Pesquisa sobre a aplicação do magnetismo em tecnologias cotidianas, sintetizada em um infográfico e apresentação oral. Competências e Habilidades: C5, H26, H27, H28.',
+                    justificativa: 'Traduzir o funcionamento de um dispositivo real para uma linguagem visual aproximou a física do dia a dia e facilitou a assimilação do tema.',
+                    link: 'https://www.canva.com/design/DAHcZu2hHfE/d-lLwUhoDhygXSEE3-DKEw/view?utm_content=DAHcZu2hHfE&utm_campaign=designshare&utm_medium=embeds&utm_source=link',
+                    obs: 'Física (Ana)'
                 },
                 {
                     titulo: 'E-book: Óleos Essenciais (Vídeo + E-book) — Química (Romuel)',
-                    descricao: 'Produção de vídeo e e-book sobre Óleos Essenciais. [Inserir descrição da proposta, matérias-primas e etapas trabalhadas.] Competências e Habilidades: C5 — Determinar as características das tecnologias associadas às Ciências da Natureza aplicadas em diferentes serviços ou contextos produtivos: indústria, manufatura, agricultura, agroindústria, extrativismo; H12 — Relacionar informações para construir modelos em Ciência e Tecnologia; H24 — Descrever propriedades físicas, químicas e/ou biológicas dos materiais, relacionando-as às suas finalidades; H25 — Identificar matérias-primas e etapas de transformação, descrevendo processos físicos, químicos e/ou biológicos.',
-                    justificativa: '[Explicar quais os objetivos propostos pelo professor e quais conhecimentos trabalhou a partir do trabalho realizado.]',
-                    links: [],
-                    obs: 'Química (Romuel) • Formato: Vídeo + E-book (inserir os links do vídeo e do e-book em links).'
+                    descricao: 'Investigação das propriedades químicas, extração e usos dos óleos essenciais, apresentada por meio de um e-book informativo e vídeo. Competências e Habilidades: C5, H12, H24, H25.',
+                    justificativa: 'A produção do e-book organizou a pesquisa de forma criativa, tornando o aprendizado mais leve e aplicável ao cotidiano.',
+                    link: 'https://www.canva.com/design/DAHcZN9bnwY/dJhWiIUG3tHPTlzsmxYR1A/view?utm_content=DAHcZN9bnwY&utm_campaign=designshare&utm_medium=embeds&utm_source=link',
+                    obs: 'Química (Romuel)'
                 }
             ]
         }
@@ -159,25 +156,22 @@ const dados = {
             ],
             '3trim': [
                 {
-                    titulo: 'Atividade 1 — [Inserir título da atividade]',
-                    descricao: '[Inserir descrição da atividade escolhida em Ciências Humanas.] Habilidades: [Inserir competências e habilidades].',
-                    justificativa: '[Inserir justificativa/análise sobre os conhecimentos trabalhados na atividade.]',
-                    link: '#',
-                    obs: 'Espaço reservado (1/3): escolher uma atividade trabalhada em Ciências Humanas e preencher título, descrição, habilidades e link.'
+                    titulo: 'Guerra Fria — Recuperação do Passe',
+                    descricao: 'Pesquisa sobre os aspectos políticos, econômicos, militares e culturais da Guerra Fria (1960–1980), sintetizada em uma apresentação visual no Canva. Competências e Habilidades: C5, H28, H30, H32, C6, H39.',
+                    justificativa: 'O uso de mapas, gráficos e símbolos substituiu o resumo tradicional, tornando o estudo mais visual e dinâmico.',
+                    link: 'https://www.canva.com/design/DAHcZrttrzI/0VcCkLcfwem92ssRE7o-Xg/view?utm_content=DAHcZrttrzI&utm_campaign=designshare&utm_medium=embeds&utm_source=link'
                 },
                 {
-                    titulo: 'Atividade 2 — [Inserir título da atividade]',
-                    descricao: '[Inserir descrição da atividade escolhida em Ciências Humanas.] Habilidades: [Inserir competências e habilidades].',
-                    justificativa: '[Inserir justificativa/análise sobre os conhecimentos trabalhados na atividade.]',
-                    link: '#',
-                    obs: 'Espaço reservado (2/3): escolher uma atividade trabalhada em Ciências Humanas e preencher título, descrição, habilidades e link.'
+                    titulo: 'República Liberal',
+                    descricao: 'Levantamento dos presidentes, mandatos, avanços e retrocessos da República Liberal em um quadro comparativo.',
+                    justificativa: 'A organização em tabela tornou o estudo direto e facilitou a comparação entre os diferentes governos do período.',
+                    link: 'https://docs.google.com/document/d/1kgz4ekOM1ZboOfedMb9vu47YVzo-RqgrkuR8FynUYGY/edit?usp=sharing'
                 },
                 {
-                    titulo: 'Atividade 3 — [Inserir título da atividade]',
-                    descricao: '[Inserir descrição da atividade escolhida em Ciências Humanas.] Habilidades: [Inserir competências e habilidades].',
-                    justificativa: '[Inserir justificativa/análise sobre os conhecimentos trabalhados na atividade.]',
-                    link: '#',
-                    obs: 'Espaço reservado (3/3): escolher uma atividade trabalhada em Ciências Humanas e preencher título, descrição, habilidades e link.'
+                    titulo: 'Brasil dos Anos de 1950',
+                    descricao: 'Criação em dupla de uma apresentação visual sobre as transformações do Brasil na década de 1950, com linha do tempo presidencial e galeria de imagens. Habilidades: H36, H39, H40.',
+                    justificativa: 'Combinar fatos políticos com aspectos culturais e cotidianos tornou a compreensão do contexto histórico mais envolvente.',
+                    link: 'https://canva.link/0y8ihr1nlh7r9b6'
                 }
             ]
         }
@@ -219,7 +213,14 @@ const dados = {
                     obs: 'Matéria: Internet das Coisas (IoT)'
                 }
             ],
-            '3trim': []
+            '3trim': [
+                {
+                    titulo: 'Hackathon Mundo SENAI',
+                    descricao: 'Execução das etapas de imersão e ideação em equipe para propor soluções que conectem o público jovem a patrocinadores de programas de tecnologia na TV.',
+                    justificativa: 'Enfrentar um desafio real de mercado desenvolveu nossa visão estratégica sobre o comportamento jovem e a criação de soluções criativas.',
+                    link: 'https://www.canva.com/design/DAHaKEZB-sM/4Tsr8FBugKjunuEJ-9yzvQ/view?utm_content=DAHaKEZB-sM&utm_campaign=designshare&utm_medium=embeds&utm_source=link'
+                }
+            ]
         }
     }
 };
